@@ -1,0 +1,42 @@
+row,level,name_uk_start,name_en,isco88_approx,soc_major,note
+1,major,Законодавці,Managers,1,,
+2,sub,Законодавці,Legislators and senior officials,11,11,
+3,sub,Керівники підприємств,Directors and chief executives,12,11,
+4,sub,Керівники малих,Managers of small enterprises,13,11,
+5,sub,Менеджери (управителі),Managers of enterprises and their units,DK-specific,11,
+6,major,Професіонали,Professionals,2,,
+7,sub,Професіонали в галузі фізичних,"Science, maths and engineering professionals",21,15;17;19,"Combines computing, engineering and physical science"
+8,sub,Професіонали в галузі наук про життя,Life science and health professionals,22,29;19,
+9,sub,Викладачі,Teaching professionals,23,25,
+10,sub,Інші професіонали,"Other professionals (business, law, culture, social)",24,13;23;27;21,
+11,major,Фахівці,Associate professionals,3,,
+12,sub,Технічні фахівці,Science and engineering technicians,31,17;15,
+13,sub,Фахівці в галузі біології,Life science and health associate professionals,32,29;31,
+14,sub,Фахівці в галузі освіти,Teaching associate professionals,33,25,
+15,sub,Інші фахівці,"Other associate professionals (finance, sales, administration)",34,13;41;43,
+16,sub,Фахівці в галузі харчової,Food-processing technologists,DK-specific,17;51,Very small group
+17,major,Технічні службовці,Clerks,4,,
+18,sub,Службовці,Office clerks,41,43,
+19,sub,Службовці,Customer services clerks,42,43,
+20,major,Працівники сфери торгівлі,Service and sales workers,5,,
+21,sub,Працівники,Personal and protective services workers,51,35;39;33,"Includes food service, personal care and protective services"
+22,sub,Моделі,"Salespersons, models and demonstrators",52,41,
+23,sub,Працівники,Other service workers,DK-specific,39,Very small group
+24,major,Кваліфіковані робітники сільського,Skilled agricultural workers,6,,
+25,sub,Кваліфіковані сільськогосподарські,Skilled agricultural and fishery workers,61,45,
+26,major,Кваліфіковані робітники з інструментом,Craft and trades workers,7,,
+27,sub,Робітники з видобутку,Extraction and building trades workers,71,47,
+28,sub,Робітники металургійних,"Metal, machinery and related trades workers",72,51;49,
+29,sub,Робітники в галузі точної,"Precision, handicraft and printing workers",73,51,
+30,sub,Інші кваліфіковані робітники,Other craft and trades workers,74,51;49,
+31,sub,Інші професійні назви робіт кваліфікованих,Other craft workers (residual),DK-specific,51;49,Very small group
+32,major,Робітники з обслуговування,Plant and machine operators,8,,
+33,sub,Робітники,Stationary plant operators,81,51,
+34,sub,Робітники,Machine operators and assemblers,82,51,
+35,sub,Водії,Drivers and mobile plant operators,83,53,
+36,sub,Інші професійні назви робіт з обслуговування,Other operators (residual),DK-specific,51;53,Very small group
+37,major,Найпростіші професії,Elementary occupations,9,,
+38,sub,Найпростіші професії торгівлі,Elementary sales and service occupations,91,37;35;41,
+39,sub,Найпростіші професії в сільському,Agricultural labourers,92,45,
+40,sub,Найпростіші професії у видобувних,"Labourers in mining, construction, manufacturing and transport",93,47;51;53,
+41,sub,"Найпростіші професії, що є загальними",General elementary occupations,DK-specific,37;53,
