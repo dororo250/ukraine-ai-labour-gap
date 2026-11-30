@@ -1,0 +1,20 @@
+row,name_uk_start,name_en
+1,Сільське господарство,"Agriculture, forestry and fishing"
+2,Добувна промисловість,Mining and quarrying
+3,Переробна промисловість,Manufacturing
+4,Постачання електроенергії,"Electricity, gas and steam supply"
+5,Водопостачання,Water supply and waste management
+6,Будівництво,Construction
+7,Оптова та роздрібна торгівля,Wholesale and retail trade
+8,Транспорт,Transport and storage
+9,Тимчасове розміщення,Accommodation and food services
+10,Інформація та телекомунікації,Information and communication
+11,Фінансова та страхова,Finance and insurance
+12,Операції з нерухомим,Real estate
+13,"Професійна, наукова","Professional, scientific and technical"
+14,Діяльність у сфері адміністративного,Administrative and support services
+15,Державне управління та оборона,Public administration and defence
+16,Освіта,Education
+17,Охорона здоров,Health and social work
+18,"Мистецтво, спорт","Arts, sport and recreation"
+19,Надання інших видів послуг,Other services
