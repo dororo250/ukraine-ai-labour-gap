@@ -1,0 +1,126 @@
+question_id,question,response_type,item,year,value_pct,page,note
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Security risks,2025,69,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Geopolitical uncertainty,2025,50,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Supply chain disruptions,2025,50,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Macroeconomic deterioration,2025,46,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Shortage of qualified staff,2025,46,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Regulatory changes,2025,13,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Internal inefficiencies,2025,9,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Absence or reduction of state support,2025,6,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Limited access to financing,2025,3,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Reduction of international financial support,2025,3,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Other,2025,3,12,
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Shortage of qualified staff,2021,13,13,2021 comparison quoted in report text
+risks,Which risks will have the greatest impact on the procurement function in 2025–2026?,multiple,Macroeconomic deterioration,2021,80.4,13,2021 comparison quoted in report text
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Lack of cooperation from suppliers,2025,47,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Shortage and insufficient qualifications of employees,2025,44,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Absence or insufficient technical capabilities,2025,34,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Other,2025,33,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Insufficient cooperation between departments,2025,26,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Inefficiency of internal processes,2025,24,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Lack of risk assessment processes,2025,17,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Conflicting goals within the organization,2025,16,14,
+risk_obstacles,Key obstacles to mitigating procurement risks,multiple,Lack of commitment from company leadership,2025,9,14,
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,AI skills | score 3,2025,17,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,AI skills | score 4,2025,27,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,AI skills | score 5,2025,37,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Strategic planning | score 3,2025,24,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Strategic planning | score 4,2025,32,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Strategic planning | score 5,2025,40,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Technical skills | score 3,2025,38,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Technical skills | score 4,2025,38,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Technical skills | score 5,2025,16,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Market knowledge | score 3,2025,11,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Market knowledge | score 4,2025,25,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Market knowledge | score 5,2025,59,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Functional analysis and analytics | score 3,2025,11,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Functional analysis and analytics | score 4,2025,35,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Functional analysis and analytics | score 5,2025,44,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Supplier relationship management | score 3,2025,13,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Supplier relationship management | score 4,2025,41,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Supplier relationship management | score 5,2025,43,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Risk management | score 3,2025,22,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Risk management | score 4,2025,35,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Risk management | score 5,2025,40,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Tendering and auctions | score 3,2025,17,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Tendering and auctions | score 4,2025,30,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Tendering and auctions | score 5,2025,40,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Contract management and regulatory framework | score 3,2025,30,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Contract management and regulatory framework | score 4,2025,29,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Contract management and regulatory framework | score 5,2025,25,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Financial skills for procurement professionals | score 3,2025,38,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Financial skills for procurement professionals | score 4,2025,32,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Financial skills for procurement professionals | score 5,2025,21,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Project management | score 3,2025,14,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Project management | score 4,2025,43,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Project management | score 5,2025,27,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Negotiation | score 3,2025,11,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Negotiation | score 4,2025,37,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Negotiation | score 5,2025,48,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Category management | score 3,2025,19,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Category management | score 4,2025,16,37,chart shows scores 3-5 only; scores 1-2 = remainder
+competencies,"Which functional competencies of team members are a priority for the next 2 years? (score 1 = not important, 5 = highly important)",rating,Category management | score 5,2025,44,37,chart shows scores 3-5 only; scores 1-2 = remainder
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Conducting the procurement procedure,2025,63,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Contract preparation and approval,2025,56,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Invoice receipt and payment,2025,46,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Needs assessment,2025,44,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Planning and supply chain management,2025,44,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Supplier selection,2025,41,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Receipt of goods,2025,37,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Market analysis,2025,20,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,IT solutions cover all procurement stages,2025,15,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Supplier relationship management,2025,15,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Other,2025,12,48,
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Contract preparation and approval,2021,48.7,49,2021 comparison quoted in report text
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Planning and supply chain management,2021,35.9,49,2021 comparison quoted in report text
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,IT solutions cover all procurement stages,2021,15.4,49,2021 comparison quoted in report text
+automated_stages,Which stages of the procurement process are automated using IT solutions?,multiple,Supplier relationship management,2021,12.8,49,2021 comparison quoted in report text
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Artificial intelligence,2025,56,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Electronic document exchange with suppliers,2025,42,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Data analysis tools,2025,42,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,End-to-end procurement process management,2025,22,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Internal collaboration tools,2025,22,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,ERP systems,2025,20,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Electronic catalogs,2025,19,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Counterparty verification tools,2025,17,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Chatbots,2025,17,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Robotic process automation (RPA),2025,17,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,E-tendering platforms,2025,14,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Other,2025,12,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Cloud solutions,2025,10,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Information security,2025,7,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,E-marketplaces,2025,3,50,
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Artificial intelligence,2021,2.6,50,2021 comparison quoted in report text
+tech_plans,Which technologies do you plan to implement in the next two years?,multiple,Electronic document exchange with suppliers,2021,69.2,50,2021 comparison quoted in report text
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Acceleration of the procurement process,2025,76,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Improvement of data quality for decision-making,2025,61,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Reduction of administrative costs,2025,47,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Increased transparency and stability of supply chains,2025,44,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Optimization of working capital,2025,29,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Cost savings,2025,20,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Increased competition among potential suppliers,2025,15,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Other,2025,8,51,
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Acceleration of the procurement process,2021,89.7,51,2021 comparison quoted in report text
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Improvement of data quality for decision-making,2021,61.5,51,2021 comparison quoted in report text
+tech_objectives,What objectives do you plan to achieve by implementing the selected technologies?,multiple,Increased competition among potential suppliers,2021,30.8,51,2021 comparison quoted in report text
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Lack of internal IT resources/support,2025,42,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Poor integration between software products,2025,41,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Large number of systems within the organization,2025,37,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Lack of funds/financing,2025,24,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Difficulties with existing/outdated software,2025,24,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Poor data quality,2025,22,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Lack of process maturity,2025,20,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,No market solutions for company-specific processes,2025,15,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Unclear results from IT implementation,2025,15,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Lack of employee qualifications,2025,14,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Other,2025,12,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Ineffective collaboration with IT department,2025,7,55,
+digital_barriers,Main barriers to digital transformation of procurement,multiple,Change management with stakeholders,2025,5,55,
+ai_stage,At what stage are you in implementing AI in procurement activities?,single,Exploration,2025,69,56,Scaling (2%) is unlabelled on the chart; value from text on p57
+ai_stage,At what stage are you in implementing AI in procurement activities?,single,Piloting,2025,17,56,Scaling (2%) is unlabelled on the chart; value from text on p57
+ai_stage,At what stage are you in implementing AI in procurement activities?,single,Implementation at the business case level,2025,3,56,Scaling (2%) is unlabelled on the chart; value from text on p57
+ai_stage,At what stage are you in implementing AI in procurement activities?,single,Scaling,2025,2,56,Scaling (2%) is unlabelled on the chart; value from text on p57
+ai_stage,At what stage are you in implementing AI in procurement activities?,single,Other,2025,8,56,Scaling (2%) is unlabelled on the chart; value from text on p57
+digital_vs_shortage,Do you feel a positive impact of digital transformation on procurement efficiency amid workforce shortages?,single,Yes,2025,53,57,
+digital_vs_shortage,Do you feel a positive impact of digital transformation on procurement efficiency amid workforce shortages?,single,Hard to say,2025,36,57,
+digital_vs_shortage,Do you feel a positive impact of digital transformation on procurement efficiency amid workforce shortages?,single,No,2025,12,57,
